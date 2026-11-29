@@ -26,5 +26,5 @@ tg://proxy?server=05.222.21.198&port=47381&secret=5-_AMOZrokJO9KWrB_FeBA
 tg://proxy?server=65.109.188.225&port=8443&secret=ameuTC0XO0FodFQ1yzE6OQQ1yzE60Q
 tg://proxy?server=speed.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=www.aaacchdaa.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-tg://proxy?server=cdnbarrel.org&port=443&secret=ee7e417407b715ff26d9fafff34e31a33b686f66662e7275
-tg://proxy?server=cdncoast.com&port=443&secret=eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275
+tg://proxy?server=pulse.driftquill.click&port=8443&secret=7ssKhl_IrYZyGFd8OFurqMtkcml2ZS5nb29nbGUuY29t
+tg://proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
