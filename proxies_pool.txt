@@ -25,6 +25,6 @@ tg://proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501
 tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
 tg://proxy?server=pulse.driftquill.click&port=8443&secret=7ssKhl_IrYZyGFd8OFurqMtkcml2ZS5nb29nbGUuY29t
 tg://proxy?server=65-109-191-243.sslip.io&port=443&secret=pnzWrdYnZwQWdSa96haZeQ
-tg://proxy?server=199.246.127.144&port=443&secret=0b0205af4ea1511058c799a11f75287b
 tg://proxy?server=hex.telehelp.top&port=443&secret=eeac244c6bafa9d8cc1385ff1b816adb7964726976652e676f6f676c652e636f6d
 tg://proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574
+tg://proxy?server=mt.add.vg&port=443&secret=94556c07f32d7b515d1340dc9abc394c
