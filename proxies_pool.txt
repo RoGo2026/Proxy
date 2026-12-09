@@ -1,4 +1,3 @@
-tg://proxy?server=85.133.196.25&port=8443&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=api.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1
 tg://proxy?server=unrestrict.online&port=8443&secret=4b6ff2f33b66b7f6e384bf77d9f9c030
 tg://proxy?server=download.antenna-mzt.live&port=443&secret=ee1c6761642b274970692424d6ee5dc05e646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665
@@ -28,3 +27,4 @@ tg://proxy?server=ccc.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 tg://proxy?server=85.133.219.30&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 tg://proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665
 tg://proxy?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872
+tg://proxy?server=65.109.98.213&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
