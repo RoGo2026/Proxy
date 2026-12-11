@@ -3,7 +3,6 @@ tg://proxy?server=api.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386
 tg://proxy?server=167.233.165.45&port=8443&secret=1603010200010001fc030386e24c3add
 tg://proxy?server=194.29.79.231&port=443&secret=dd19c5c2eadffe155cff778d6022b5713d
 tg://proxy?server=a2.callofdutyc.com&port=2083&secret=df9cb1eb497ea0e49d3b1af2cb774e6d
-tg://proxy?server=5.222.99.162&port=8443&secret=dd1603010200010001fc030386e24c3add
 tg://proxy?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6
 tg://proxy?server=its.fastprx.co.uk&port=2086&secret=d2289d65c760a8245e24ffc2e3a3ba27
 tg://proxy?server=185.19.40.56&port=4455&secret=dd104462821249bd7ac519130220c25d09
@@ -28,3 +27,4 @@ tg://proxy?server=ykima.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c
 tg://proxy?server=t.meow-network.com&port=443&secret=ee5622e11fff3e49bcc85280197a6106b5742e6d656f772d6e6574776f726b2e636f6d
 tg://proxy?server=akenai.tg&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b
 tg://proxy?server=fast.mishutkin.click&port=443&secret=eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d
+tg://proxy?server=p.lite64.top&port=443&secret=eee3dfe8e59202ba62b5da063ddddaa8106c69746536342e73697465
