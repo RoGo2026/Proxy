@@ -1,5 +1,6 @@
 tg://proxy?server=5.78.77.99&port=443&secret=ee00000000000000000000000000000000616e6e6173682e636f6d
 tg://proxy?server=vseti.cfd&port=443&secret=ee477ff2073ee3ff9f8e40b7719a21dfb076736574692e636664
+tg://proxy?server=85.133.224.135&port=8443&secret=104462821249bd7ac519130220c25d09
 tg://proxy?server=tables.tamarwood.com&port=8443&secret=eed9fe66b4e3675c12e448203af46ae2ec616c646572706174682e6272656e6b746563682e636f6d
 tg://proxy?server=cakes.cedarbakes.com&port=8443&secret=eed9fe66b4e3675c12e448203af46ae2ec6f616b2e74617276656e6c6f6769632e636f6d
 tg://proxy?server=paydar.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -27,4 +28,3 @@ tg://proxy?server=delo47.tidelark.cc&port=443&secret=ee214011ba04108a7b1836df3a5
 tg://proxy?server=ultra.mishutkin.click&port=443&secret=eed02e349163d9ea4376a2ae6a94fc550b64726976652e676f6f676c652e636f6d
 tg://proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c
 tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
-tg://proxy?server=ccc.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
